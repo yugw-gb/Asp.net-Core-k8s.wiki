@@ -1,0 +1,2 @@
+Welcome to the Asp.net-Core-k8s wiki!
+一个好的开始，从这里。
